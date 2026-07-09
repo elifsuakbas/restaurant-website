@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sepet | Tost & Lezzet</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html#menu" aria-label="Tost ve Lezzet ana sayfa">
+      <span class="brand-icon">TL</span>
+      <span>
+        <strong>Tost & Lezzet</strong>
+        <small>siparis sepeti</small>
+      </span>
+    </a>
+
+    <nav class="nav" aria-label="Site bolumleri">
+      <a href="index.html#menu">Menu</a>
+      <a href="sepet.html">Sepet <span class="cart-badge" data-cart-count>0</span></a>
+      <a href="odeme.html">Odeme</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero compact">
+      <p class="eyebrow">Adim 2</p>
+      <h1>Sepetini kontrol et.</h1>
+      <p>Urun adetlerini artirabilir, azaltabilir ve hazir oldugunda odeme sayfasina gecebilirsin.</p>
+    </section>
+
+    <section class="section order-section" aria-labelledby="cart-title">
+      <div>
+        <p class="eyebrow">Secilen urunler</p>
+        <h2 id="cart-title">Sepet</h2>
+        <p class="muted">Musteri once menu sayfasinda urun secip buraya gelir. Bu sayfa siparis onayi gibidir.</p>
+        <button class="button ghost-dark inline-button" type="button" data-clear-cart>Sepeti temizle</button>
+      </div>
+      <div class="cart" id="cartDetail"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <strong>Tost & Lezzet</strong>
+    <span>Her gun 10:00 - 23:00</span>
+    <span>Telefon: 0555 000 00 00</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
